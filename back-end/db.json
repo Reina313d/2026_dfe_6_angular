@@ -1,0 +1,47 @@
+{
+  "patients": [
+    {
+      "id": "1",
+      "nom": "Ramatoulaye",
+      "prenom": "Diouf",
+      "mail": "ramad62@gmail.com",
+      "age": 20
+    },
+    {
+      "id": "2",
+      "nom": "Haby",
+      "prenom": "Niang",
+      "mail": "niangballo@gmail.com",
+      "age": 22
+    },
+    {
+      "id": "3",
+      "nom": "Moussou",
+      "prenom": "Kebe",
+      "mail": "oumou@gmail.com",
+      "age": 4
+    },
+    {
+      "id": "3",
+      "nom": "Amy",
+      "prenom": "Ndaiye",
+      "mail": "amy.ndaiye@example.com",
+      "age": 4
+    },
+    {
+      "prenom": "Arame",
+      "nom": "Seck",
+      "email": "mara@gmail.com",
+      "id": "HTpHkmGDNq8"
+    }
+  ],
+  "parents": [
+    {
+      "id": "1",
+      "nom": "Diouf",
+      "prenom": "Moussa",
+      "mail": "moussa.diouf@example.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

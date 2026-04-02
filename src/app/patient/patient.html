@@ -1,0 +1,37 @@
+<div class="card">
+  <div class="card-header">
+    <div class="row">
+      <div class="col-5">{{ title }}</div>
+
+      <div class="col-3">
+        <input class="form-control me-2" type="search" placeholder="Search" />
+      </div>
+
+      <div class="col-4">
+        <a href="/direction" class="btn btn-outline-success">
+          Ajouter un patient
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Prenom</th>
+      <th>Nom</th>
+      <th>Email</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let p of tableauPatients2">
+      <th>{{ p.id }}</th>
+      <td>{{ p.prenom }}</td>
+      <td>{{ p.nom }}</td>
+      <td>{{ p.email }}</td>
+    </tr>
+  </tbody>
+</table>
