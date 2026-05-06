@@ -1,0 +1,61 @@
+{
+  "patients": [
+    {
+      "id": "7f2d",
+      "prenom": "Aminata",
+      "nom": "Mbengue",
+      "mail": "mbenguista@gmail.com",
+      "age": 55
+    },
+    {
+      "id": "26eb",
+      "prenom": "Betty",
+      "nom": "Sow",
+      "mail": "sowbetty640@gmail.com",
+      "age": 20
+    },
+    {
+      "id": "189b",
+      "prenom": "Ramatoulaye",
+      "nom": "Diouf",
+      "mail": "admin@gmail.com",
+      "age": 20
+    },
+    {
+      "prenom": "Moussou",
+      "nom": "Dabo",
+      "mail": "miachou04@gmail.com",
+      "age": 36,
+      "id": "eJ1gH66A03o"
+    },
+    {
+      "prenom": "Seydou",
+      "nom": "Keita",
+      "mail": "dou17@gmail.com",
+      "age": 29,
+      "id": "V7cAOfMAmIk"
+    },
+    {
+      "prenom": "Mada",
+      "nom": "Faye",
+      "mail": "madada@gmail.com",
+      "age": 3,
+      "id": "B0Nd7r2Ar3k"
+    },
+    {
+      "prenom": "Serigne Fallou",
+      "nom": "Ba",
+      "mail": "fadel18@gmail.com",
+      "age": 3,
+      "id": "IXkzvoiv0wk"
+    },
+    {
+      "prenom": "Salimata",
+      "nom": "Gueye",
+      "mail": "lissa@gmail.com",
+      "age": 8,
+      "id": "twMIPdqYC4Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
